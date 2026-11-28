@@ -84,6 +84,8 @@ The bibtex entry for the paper is:
 
 ## Papers using `GeophysicalFlows.jl`
 
+1. Barman, B. and Ray, R. K. (2026). Fourier-feature-embedded complex-valued physics-informed convolutional residual networks for sparse and gappy noisy flow-field reconstruction. arXiv preprint arXiv.2610.22743, doi:[10.48550/arXiv.2610.22743](https://doi.org/10.48550/arXiv.2610.22743).
+
 1. Parfenyev, V. (2026). Learning minimum-time navigation policies in two-dimensional flows with a genetic algorithm. arXiv preprint arXiv.2610.12177, doi:[10.48550/arXiv.2610.12177](https://doi.org/10.48550/arXiv.2610.12177).
 
 1. Huang, D. Z. and Stuart, A. M. (2026). Cost-accuracy trade-offs: neural operator vs classical numerical solver. arXiv preprint arXiv.2609.24021, doi:[10.48550/arXiv.2609.24021](https://doi.org/10.48550/arXiv.2609.24021).
@@ -121,6 +123,8 @@ The bibtex entry for the paper is:
 1. Pearson, B., Wagner, C., Fox-Kemper, B., and Samelson, R. (2025). Estimating spectral fluxes in quasi-two-dimensional flows with advective structure functions and Bessel functions. _Journal of Physical Oceanography_, **55**(9), 1335–1352, doi:[10.1175/JPO-D-24-0211.1](https://doi.org/10.1175/JPO-D-24-0211.1).
 
 1. Lobo, M., Griffies, S. M., and Zhang, W. (2025). Vertical structure of baroclinic instability in a three-layer quasigeostrophic model over a sloping bottom. _Journal of Physical Oceanography_, **55**(4), 341–359, doi:[10.1175/JPO-D-24-0130.1](https://doi.org/10.1175/JPO-D-24-0130.1).
+
+1. Crowe, M. N. (2025). QGDipoles.jl: a Julia package for calculating dipolar vortex solutions to the quasi-geostrophic equations. _Journal of Open Source Software_, **10**(108), 7767, doi:[10.21105/joss.07767](https://doi.org/10.21105/joss.07767).
 
 1. Crowe, M. N. and Sutyrin, G. G. (2025). Symmetry breaking and nonlinear transformation of two-layer eastward propagating dipoles. _Physics of Fluids_, **37**(2), 021708, doi:[10.1063/5.0251761](https://doi.org/10.1063/5.0251761).
 
