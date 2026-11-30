@@ -84,6 +84,8 @@ The bibtex entry for the paper is:
 
 ## Papers using `GeophysicalFlows.jl`
 
+1. Shi, J. and Kang, W. (2026). Jupiter's polar vortex structure and drift reveal its atmospheric dynamics. arXiv preprint arXiv.2611.36344, doi:[10.48550/arXiv.2611.36344](https://doi.org/10.48550/arXiv.2611.36344).
+
 1. Barman, B. and Ray, R. K. (2026). Fourier-feature-embedded complex-valued physics-informed convolutional residual networks for sparse and gappy noisy flow-field reconstruction. arXiv preprint arXiv.2610.22743, doi:[10.48550/arXiv.2610.22743](https://doi.org/10.48550/arXiv.2610.22743).
 
 1. Parfenyev, V. (2026). Learning minimum-time navigation policies in two-dimensional flows with a genetic algorithm. arXiv preprint arXiv.2610.12177, doi:[10.48550/arXiv.2610.12177](https://doi.org/10.48550/arXiv.2610.12177).
